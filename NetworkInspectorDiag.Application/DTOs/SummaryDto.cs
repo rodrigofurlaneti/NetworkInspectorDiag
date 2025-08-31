@@ -1,0 +1,1 @@
+namespace NetworkInspectorDiag.Application.DTOs { public sealed class SummaryDto { public int TotalPorts { get; init; } public int Open { get; init; } public int Closed { get; init; } public int Filtered { get; init; } public int Error { get; init; } } }

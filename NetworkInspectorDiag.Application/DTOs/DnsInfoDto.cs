@@ -1,0 +1,1 @@
+namespace NetworkInspectorDiag.Application.DTOs { public sealed class DnsInfoDto { public string? Hostname { get; init; } public string? IPv4 { get; init; } public string? IPv6 { get; init; } public string? ReverseDns { get; init; } } }

@@ -1,0 +1,1 @@
+namespace NetworkInspectorDiag.Application.Commands { public sealed record RunAssessmentCommand(string Host, System.Collections.Generic.IEnumerable<int>? Ports, int TimeoutMs = 800, int MaxConcurrency = 200, bool OpenOnly = false); }

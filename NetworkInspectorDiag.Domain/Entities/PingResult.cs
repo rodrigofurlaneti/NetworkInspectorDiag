@@ -1,0 +1,1 @@
+namespace NetworkInspectorDiag.Domain.Entities { public sealed class PingResult { public bool Success { get; init; } public long? RoundtripTimeMs { get; init; } public string? Message { get; init; } } }

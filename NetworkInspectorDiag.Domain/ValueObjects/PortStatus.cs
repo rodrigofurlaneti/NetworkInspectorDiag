@@ -1,0 +1,1 @@
+namespace NetworkInspectorDiag.Domain.ValueObjects { public enum PortStatus { Open, Closed, Filtered, Error } }

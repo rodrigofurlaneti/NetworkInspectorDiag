@@ -1,0 +1,1 @@
+namespace NetworkInspectorDiag.Application.DTOs { public sealed class TracerouteHopDto { public int Hop { get; init; } public string? Address { get; init; } public string? RttMs { get; init; } public string? Status { get; init; } } }

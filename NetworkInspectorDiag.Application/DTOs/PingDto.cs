@@ -1,0 +1,1 @@
+namespace NetworkInspectorDiag.Application.DTOs { public sealed class PingDto { public bool Success { get; init; } public long? RoundtripTimeMs { get; init; } public string? Message { get; init; } } }

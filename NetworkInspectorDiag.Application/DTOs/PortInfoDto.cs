@@ -1,0 +1,2 @@
+using NetworkInspectorDiag.Domain.ValueObjects;
+namespace NetworkInspectorDiag.Application.DTOs { public sealed class PortInfoDto { public int Port { get; init; } public string ServiceName { get; init; } = string.Empty; public PortStatus Status { get; init; } public string? Note { get; init; } } }

@@ -1,0 +1,1 @@
+namespace NetworkInspectorDiag.Domain.Interfaces { public interface IServiceMapper { string GetServiceName(int port); } }
